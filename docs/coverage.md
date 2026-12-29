@@ -1,4 +1,6 @@
-# Coverage of v0.1.3
+# Coverage of v0.8.0
+
+v0.8.0 is the 0.1.3 test build under a new number.
 
 ## Translation
 | Part | Done | Left |

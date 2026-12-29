@@ -14,10 +14,7 @@ The parts that most need a player are listed under [Status](#status).
 
 ## Play it
 
-**No patch has been published yet.** Version 0.1.3 is built and in testing. When it is released, the download will be on the
-[Releases](https://github.com/retro-trans/Hayarigami-3/releases) page. Until then you can [build it](#translate-it) from your own copy.
-
-Version 0.1.3 covers:
+The latest release is **[v0.8.0](https://github.com/retro-trans/Hayarigami-3/releases/tag/v0.8.0)**, the first public version. It covers:
 
 - The full story: prologue, Cases 0 to 3, the Final Case, Ranko's case and D.K.'s case, with all choices and endings.
 - Keywords, deduction boards, branch trees, all 200 database entries, menus, options, credits, and the rules and messages of the minigame.
@@ -31,9 +28,12 @@ every clue are kept. [docs/translation_notes.md](docs/translation_notes.md) list
 
 ### Apply
 
+Open [Retro Trans](https://github.com/retro-trans/retro-trans-tools/releases/latest), click **Refresh catalog**, choose **Automatic**, select
+your clean Japanese ISO, and patch to **Latest**. For manual installation, use the full patch below.
+
 | Platform | Edition | Required input | Patch |
 | --- | --- | --- | --- |
-| PSP | Original (ULJS-00204, version 1.01) | Japanese disc as a plain `.iso` | `Hayarigami 3 (English) v0.1.3.xdelta` (not published yet) |
+| PSP | Original (ULJS-00204, version 1.01) | Japanese disc as a plain `.iso` | [Hayarigami-3-English-v0.8.0.xdelta](https://github.com/retro-trans/Hayarigami-3/releases/download/v0.8.0/Hayarigami-3-English-v0.8.0.xdelta) |
 
 Your `.iso` must match these values. Convert a `.cso` to `.iso` first.
 
@@ -44,7 +44,7 @@ Your `.iso` must match these values. Convert a `.cso` to `.iso` first.
 
 Use Delta Patcher, or xdelta3 on the command line:
 
-    xdelta3 -d -s "Hayarigami 3 (Japan).iso" "Hayarigami 3 (English) v0.1.3.xdelta" "Hayarigami 3 (English v0.1.3).iso"
+    xdelta3 -d -s "Hayarigami 3 (Japan).iso" Hayarigami-3-English-v0.8.0.xdelta "Hayarigami 3 (English v0.8.0).iso"
 
 The result must have the SHA-1 `6a2a3101b40ba3702febf513f7efd07f4468ef5e`.
 
@@ -153,7 +153,7 @@ Fonts, both under the SIL Open Font License 1.1: [Noto Sans JP](tools/fonts/OFL-
 
 **Played in English:** Case 0, D.K.'s case and the Final Case from the start to a bad result, by a script that picks choices at random; the
 menus that can be reached; all rules pages of the minigame; every translated illustration. No crash was found. Cases 1 to 3 and Ranko's
-case were played the same way in version 0.1.0, not all of them to the end.
+case were played the same way in an earlier test build (0.1.0), not all of them to the end.
 
 **Not played yet:** good endings and most routes, matches of the minigame (they need a second PSP), and anything on a real console. Nobody
 has read the whole game on screen.

@@ -1,5 +1,5 @@
-"""Patch file for a build.  python tools/package.py 0.1.0     (builds first; about 1-3 minutes)
-Writes work/output/Hayarigami 3 (English) v0.1.0.iso, .xdelta and .json, applies the patch to the original and compares checksums.
+"""Patch file for a build.  python tools/package.py 0.8.0     (builds first; about 1-3 minutes)
+Writes work/output/Hayarigami 3 (English) v0.8.0.iso, .xdelta and .json, applies the patch to the original and compares checksums.
 Keeps the full image of this version only, and the ten newest xdelta files. Publishes nothing."""
 import hashlib, json, os, sys, time
 from pathlib import Path

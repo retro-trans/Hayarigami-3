@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.8.0 (2026-12-29)
+First public release. The game is the same as the 0.1.3 test build, under a new number.
+
 ## v0.1.3 (2026-12-29)
 Local build, not released.
 * Backlog: the label "Resume" ran off the right edge of the screen; it now reads "Close" (B04).
