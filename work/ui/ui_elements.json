@@ -1,0 +1,1490 @@
+[
+{
+"file": "bg5569a.txp",
+"text": "New\nGame",
+"x": 16,
+"y": 21,
+"w": 61,
+"h": 43
+},
+{
+"file": "bg5569a.txp",
+"text": "New\nGame",
+"x": 112,
+"y": 21,
+"w": 61,
+"h": 43
+},
+{
+"file": "bg5569a.txp",
+"text": "Continue",
+"x": 3,
+"y": 117,
+"w": 88,
+"h": 15
+},
+{
+"file": "bg5569a.txp",
+"text": "Continue",
+"x": 103,
+"y": 117,
+"w": 81,
+"h": 15
+},
+{
+"file": "bg5569a.txp",
+"text": "Sharing",
+"x": 5,
+"y": 199,
+"w": 84,
+"h": 24
+},
+{
+"file": "bg5569a.txp",
+"text": "Sharing",
+"x": 101,
+"y": 199,
+"w": 84,
+"h": 24
+},
+{
+"file": "bg5569a.txp",
+"text": "Extras",
+"x": 12,
+"y": 284,
+"w": 69,
+"h": 16
+},
+{
+"file": "bg5569a.txp",
+"text": "Extras",
+"x": 108,
+"y": 284,
+"w": 69,
+"h": 16
+},
+{
+"file": "bg5569a.txp",
+"text": "Options",
+"x": 5,
+"y": 365,
+"w": 83,
+"h": 24
+},
+{
+"file": "bg5569a.txp",
+"text": "Options",
+"x": 101,
+"y": 365,
+"w": 83,
+"h": 24
+},
+{
+"file": "bg5569b.txp",
+"text": "Prologue",
+"x": 2,
+"y": 34,
+"w": 88,
+"h": 20
+},
+{
+"file": "bg5569b.txp",
+"text": "Prologue",
+"x": 102,
+"y": 34,
+"w": 82,
+"h": 20
+},
+{
+"file": "bg5569b.txp",
+"text": "Scenario\nSelect",
+"x": 3,
+"y": 104,
+"w": 88,
+"h": 40
+},
+{
+"file": "bg5569b.txp",
+"text": "Scenario\nSelect",
+"x": 101,
+"y": 105,
+"w": 84,
+"h": 38
+},
+{
+"file": "bg5569b.txp",
+"text": "Demo",
+"x": 15,
+"y": 201,
+"w": 63,
+"h": 16
+},
+{
+"file": "bg5569b.txp",
+"text": "Demo",
+"x": 111,
+"y": 201,
+"w": 63,
+"h": 16
+},
+{
+"file": "bg5569b.txp",
+"text": "Trailer",
+"x": 9,
+"y": 282,
+"w": 76,
+"h": 18
+},
+{
+"file": "bg5569b.txp",
+"text": "Trailer",
+"x": 105,
+"y": 282,
+"w": 76,
+"h": 18
+},
+{
+"file": "bg5569b.txp",
+"text": "Mini\nGame",
+"x": 16,
+"y": 351,
+"w": 61,
+"h": 45
+},
+{
+"file": "bg5569b.txp",
+"text": "Mini\nGame",
+"x": 112,
+"y": 351,
+"w": 61,
+"h": 45
+},
+{
+"file": "SelecterC.txp",
+"text": "NEW",
+"x": 101,
+"y": 6,
+"w": 31,
+"h": 12
+},
+{
+"file": "SelecterC.txp",
+"text": "Class S",
+"x": 14,
+"y": 79,
+"w": 84,
+"h": 22
+},
+{
+"file": "SelecterC.txp",
+"text": "Class A",
+"x": 14,
+"y": 127,
+"w": 89,
+"h": 22
+},
+{
+"file": "SelecterC.txp",
+"text": "Class B",
+"x": 14,
+"y": 175,
+"w": 87,
+"h": 22
+},
+{
+"file": "SelecterC.txp",
+"text": "Class C",
+"x": 14,
+"y": 223,
+"w": 87,
+"h": 22
+},
+{
+"file": "SelecterC.txp",
+"text": "Class D",
+"x": 142,
+"y": 79,
+"w": 89,
+"h": 22
+},
+{
+"file": "SelecterC.txp",
+"text": "Class —",
+"x": 142,
+"y": 127,
+"w": 92,
+"h": 22
+},
+{
+"file": "SelectBG.txp",
+"text": "Total read",
+"x": 314,
+"y": 13,
+"w": 71,
+"h": 13
+},
+{
+"file": "SelectBG.txp",
+"text": "Choose a scenario to play",
+"x": 113,
+"y": 64,
+"w": 255,
+"h": 24
+},
+{
+"file": "SelectBG.txp",
+"text": "Best rank",
+"x": 45,
+"y": 177,
+"w": 87,
+"h": 17
+},
+{
+"file": "SelectBG.txp",
+"text": "Read",
+"x": 308,
+"y": 176,
+"w": 47,
+"h": 18
+},
+{
+"file": "SelectBG.txp",
+"text": "OK",
+"x": 47,
+"y": 226,
+"w": 24,
+"h": 13
+},
+{
+"file": "SelectBG.txp",
+"text": "Details",
+"x": 46,
+"y": 249,
+"w": 52,
+"h": 14
+},
+{
+"file": "SelectBG.txp",
+"text": "Main menu",
+"x": 346,
+"y": 249,
+"w": 93,
+"h": 14
+},
+{
+"file": "option_01.txp",
+"text": "Options",
+"x": 204,
+"y": 4,
+"w": 72,
+"h": 22
+},
+{
+"file": "option_01.txp",
+"text": "Sound",
+"x": 42,
+"y": 48,
+"w": 58,
+"h": 18
+},
+{
+"file": "option_01.txp",
+"text": "Music volume",
+"x": 97,
+"y": 79,
+"w": 113,
+"h": 14
+},
+{
+"file": "option_01.txp",
+"text": "Effects volume",
+"x": 97,
+"y": 101,
+"w": 118,
+"h": 14
+},
+{
+"file": "option_01.txp",
+"text": "Skip unread text",
+"x": 42,
+"y": 138,
+"w": 147,
+"h": 23
+},
+{
+"file": "option_01.txp",
+"text": "On",
+"x": 321,
+"y": 141,
+"w": 26,
+"h": 14
+},
+{
+"file": "option_01.txp",
+"text": "Off",
+"x": 381,
+"y": 140,
+"w": 30,
+"h": 15
+},
+{
+"file": "option_01.txp",
+"text": "Auto play delay",
+"x": 41,
+"y": 173,
+"w": 139,
+"h": 23
+},
+{
+"file": "option_01.txp",
+"text": "sec",
+"x": 357,
+"y": 180,
+"w": 27,
+"h": 10
+},
+{
+"file": "option_01.txp",
+"text": "Key config",
+"x": 41,
+"y": 207,
+"w": 96,
+"h": 22
+},
+{
+"file": "option_01.txp",
+"text": "Select",
+"x": 30,
+"y": 251,
+"w": 50,
+"h": 14
+},
+{
+"file": "option_01.txp",
+"text": "Reset",
+"x": 108,
+"y": 252,
+"w": 46,
+"h": 13
+},
+{
+"file": "option_01.txp",
+"text": "Apply",
+"x": 242,
+"y": 251,
+"w": 50,
+"h": 18
+},
+{
+"file": "option_01.txp",
+"text": "Cancel",
+"x": 389,
+"y": 251,
+"w": 56,
+"h": 14
+},
+{
+"file": "option_02.txp",
+"text": "Key Config",
+"x": 189,
+"y": 4,
+"w": 102,
+"h": 22
+},
+{
+"file": "option_02.txp",
+"text": "One-handed",
+"x": 192,
+"y": 33,
+"w": 82,
+"h": 13
+},
+{
+"file": "option_02.txp",
+"text": "Select",
+"x": 30,
+"y": 251,
+"w": 50,
+"h": 14
+},
+{
+"file": "option_02.txp",
+"text": "Reset",
+"x": 108,
+"y": 252,
+"w": 46,
+"h": 13
+},
+{
+"file": "option_02.txp",
+"text": "Apply",
+"x": 261,
+"y": 251,
+"w": 50,
+"h": 18
+},
+{
+"file": "option_02.txp",
+"text": "Cancel",
+"x": 389,
+"y": 251,
+"w": 56,
+"h": 14
+},
+{
+"file": "musicBG.txp",
+"text": "Owned",
+"x": 330,
+"y": 19,
+"w": 61,
+"h": 16
+},
+{
+"file": "musicBG.txp",
+"text": "Name",
+"x": 70,
+"y": 47,
+"w": 41,
+"h": 11
+},
+{
+"file": "musicBG.txp",
+"text": "How to unlock",
+"x": 171,
+"y": 44,
+"w": 93,
+"h": 13
+},
+{
+"file": "musicBG.txp",
+"text": "Sound Archive",
+"x": 26,
+"y": 12,
+"w": 132,
+"h": 17
+},
+{
+"file": "OFBG0.txp",
+"text": "Back",
+"x": 233,
+"y": 249,
+"w": 44,
+"h": 16
+},
+{
+"file": "OFBG0.txp",
+"text": "Info",
+"x": 309,
+"y": 250,
+"w": 38,
+"h": 15
+},
+{
+"file": "OFBG0.txp",
+"text": "Found",
+"x": 363,
+"y": 251,
+"w": 42,
+"h": 13
+},
+{
+"file": "musicParts.txp",
+"text": "Play",
+"x": 1,
+"y": 4,
+"w": 34,
+"h": 18
+},
+{
+"file": "musicParts.txp",
+"text": "Pause",
+"x": 36,
+"y": 5,
+"w": 45,
+"h": 13
+},
+{
+"file": "musicParts.txp",
+"text": "Stop",
+"x": 2,
+"y": 26,
+"w": 31,
+"h": 14
+},
+{
+"file": "musicParts.txp",
+"text": "Back",
+"x": 1,
+"y": 45,
+"w": 32,
+"h": 11
+},
+{
+"file": "sys1.txp",
+"text": "OK",
+"x": 3,
+"y": 166,
+"w": 22,
+"h": 12
+},
+{
+"file": "sys2.txp",
+"text": "New\nGame",
+"x": 6,
+"y": 12,
+"w": 51,
+"h": 35
+},
+{
+"file": "sys2.txp",
+"text": "Con-\ntinue",
+"x": 72,
+"y": 12,
+"w": 47,
+"h": 35
+},
+{
+"file": "sys2.txp",
+"text": "Sound\nArchive",
+"x": 133,
+"y": 145,
+"w": 63,
+"h": 32
+},
+{
+"file": "sys2.txp",
+"text": "Options",
+"x": 134,
+"y": 219,
+"w": 66,
+"h": 17
+},
+{
+"file": "sys2.txp",
+"text": "End",
+"x": 8,
+"y": 100,
+"w": 27,
+"h": 13
+},
+{
+"file": "SelectBG.txp",
+"text": "Total read",
+"x": 314,
+"y": 13,
+"w": 71,
+"h": 13
+},
+{
+"file": "SelectBG.txp",
+"text": "Choose a scenario to play",
+"x": 113,
+"y": 64,
+"w": 255,
+"h": 24
+},
+{
+"file": "SelectBG.txp",
+"text": "Best rank",
+"x": 45,
+"y": 177,
+"w": 87,
+"h": 17
+},
+{
+"file": "SelectBG.txp",
+"text": "Read",
+"x": 308,
+"y": 176,
+"w": 47,
+"h": 18
+},
+{
+"file": "SelectBG.txp",
+"text": "OK",
+"x": 47,
+"y": 226,
+"w": 24,
+"h": 13
+},
+{
+"file": "SelectBG.txp",
+"text": "Details",
+"x": 46,
+"y": 249,
+"w": 52,
+"h": 14
+},
+{
+"file": "SelectBG.txp",
+"text": "Main menu",
+"x": 346,
+"y": 249,
+"w": 93,
+"h": 14
+},
+{
+"file": "ci9640.txp",
+"text": "Resume from this point?",
+"x": 126,
+"y": 59,
+"w": 227,
+"h": 22
+},
+{
+"file": "ci9640.txp",
+"text": "Yes",
+"x": 193,
+"y": 109,
+"w": 33,
+"h": 15
+},
+{
+"file": "ci9640.txp",
+"text": "No",
+"x": 269,
+"y": 109,
+"w": 26,
+"h": 15
+},
+{
+"file": "ci9650.txp",
+"text": "As for the detective in the lobby—",
+"x": 15,
+"y": 160,
+"w": 312,
+"h": 23
+},
+{
+"file": "ci9650.txp",
+"text": "I have no idea what’s going on...",
+"x": 77,
+"y": 190,
+"w": 296,
+"h": 23
+},
+{
+"file": "ci9650.txp",
+"text": "Is it about the missing politicians?",
+"x": 77,
+"y": 221,
+"w": 314,
+"h": 22
+},
+{
+"file": "ci9650.txp",
+"text": "He’s too hard on a kid.",
+"x": 76,
+"y": 250,
+"w": 208,
+"h": 18
+},
+{
+"file": "sg_tutorial.txp",
+"text": "Haguro K.",
+"x": 33,
+"y": 11,
+"w": 70,
+"h": 14
+},
+{
+"file": "sg_tutorial.txp",
+"text": "Haguro K.",
+"x": 167,
+"y": 11,
+"w": 70,
+"h": 14
+},
+{
+"file": "sg_tutorial.txp",
+"text": "Kazami",
+"x": 157,
+"y": 58,
+"w": 57,
+"h": 14
+},
+{
+"file": "sg_system.txp",
+"text": "OK",
+"x": 33,
+"y": 11,
+"w": 27,
+"h": 14
+},
+{
+"file": "sg_system.txp",
+"text": "Status",
+"x": 33,
+"y": 36,
+"w": 55,
+"h": 14
+},
+{
+"file": "sg_system.txp",
+"text": "Cancel",
+"x": 33,
+"y": 60,
+"w": 60,
+"h": 16
+},
+{
+"file": "sg_system.txp",
+"text": "Menu",
+"x": 40,
+"y": 88,
+"w": 52,
+"h": 14
+},
+{
+"file": "sg_logo.txp",
+"text": "Mary of the",
+"x": 45,
+"y": 32,
+"w": 244,
+"h": 49
+},
+{
+"file": "sg_logo.txp",
+"text": "Old Schoolhouse",
+"x": 12,
+"y": 92,
+"w": 312,
+"h": 35
+},
+{
+"file": "ci9104.txp",
+"text": "OK",
+"x": 11,
+"y": 22,
+"w": 46,
+"h": 25
+},
+{
+"file": "ci9105.txp",
+"text": "NG",
+"x": 11,
+"y": 23,
+"w": 48,
+"h": 26
+},
+{
+"file": "ci9503.txp",
+"text": "OK",
+"x": 22,
+"y": 45,
+"w": 84,
+"h": 43
+},
+{
+"file": "ci9504.txp",
+"text": "NG",
+"x": 21,
+"y": 45,
+"w": 85,
+"h": 43
+},
+{
+"file": "ci9110.txp",
+"text": "What Happened?",
+"x": 206,
+"y": 7,
+"w": 188,
+"h": 25
+},
+{
+"file": "ci9120.txp",
+"text": "What Is on the Video?",
+"x": 156,
+"y": 7,
+"w": 238,
+"h": 20
+},
+{
+"file": "ci9130.txp",
+"text": "Link to Similar Cases",
+"x": 165,
+"y": 6,
+"w": 229,
+"h": 21
+},
+{
+"file": "ci9140.txp",
+"text": "Trick or Grudge?",
+"x": 209,
+"y": 6,
+"w": 185,
+"h": 26
+},
+{
+"file": "ci9150.txp",
+"text": "The Ghostly Woman",
+"x": 174,
+"y": 7,
+"w": 221,
+"h": 25
+},
+{
+"file": "ci9160.txp",
+"text": "Suspicions about Aya",
+"x": 162,
+"y": 7,
+"w": 233,
+"h": 25
+},
+{
+"file": "ci9170.txp",
+"text": "Sorting Out the Case",
+"x": 171,
+"y": 7,
+"w": 223,
+"h": 25
+},
+{
+"file": "ci9180.txp",
+"text": "What Kurosaki Points To",
+"x": 119,
+"y": 6,
+"w": 275,
+"h": 21
+},
+{
+"file": "ci9190.txp",
+"text": "Two Kinds of Drug",
+"x": 190,
+"y": 7,
+"w": 205,
+"h": 25
+},
+{
+"file": "ci9200.txp",
+"text": "The Situation So Far",
+"x": 172,
+"y": 7,
+"w": 223,
+"h": 20
+},
+{
+"file": "ci9210.txp",
+"text": "Kurosaki Shiori",
+"x": 222,
+"y": 6,
+"w": 173,
+"h": 21
+},
+{
+"file": "ci9220.txp",
+"text": "Who Killed Seo?",
+"x": 217,
+"y": 7,
+"w": 177,
+"h": 20
+},
+{
+"file": "ci9230.txp",
+"text": "What Is the Red Vest?",
+"x": 156,
+"y": 7,
+"w": 238,
+"h": 20
+},
+{
+"file": "ci9240.txp",
+"text": "The Miscarriage",
+"x": 215,
+"y": 7,
+"w": 179,
+"h": 25
+},
+{
+"file": "ci9250.txp",
+"text": "The Truth of the Photo",
+"x": 144,
+"y": 7,
+"w": 250,
+"h": 20
+},
+{
+"file": "ci9260.txp",
+"text": "The Fetus and a Contradiction",
+"x": 64,
+"y": 7,
+"w": 331,
+"h": 20
+},
+{
+"file": "ci9270.txp",
+"text": "The Letter to Ayako",
+"x": 176,
+"y": 6,
+"w": 218,
+"h": 26
+},
+{
+"file": "ci9280.txp",
+"text": "Secrets of the Past",
+"x": 190,
+"y": 7,
+"w": 205,
+"h": 20
+},
+{
+"file": "ci9290.txp",
+"text": "What Seo Wanted",
+"x": 198,
+"y": 7,
+"w": 197,
+"h": 20
+},
+{
+"file": "ci9300.txp",
+"text": "A Clear Contradiction",
+"x": 155,
+"y": 7,
+"w": 240,
+"h": 20
+},
+{
+"file": "ci9310.txp",
+"text": "Todoroki’s Words",
+"x": 197,
+"y": 6,
+"w": 197,
+"h": 21
+},
+{
+"file": "ci9320.txp",
+"text": "What Lurks in the Sewer",
+"x": 124,
+"y": 6,
+"w": 271,
+"h": 21
+},
+{
+"file": "ci9330.txp",
+"text": "What Feels Wrong",
+"x": 191,
+"y": 7,
+"w": 204,
+"h": 25
+},
+{
+"file": "ci9340.txp",
+"text": "The Charred Body",
+"x": 196,
+"y": 7,
+"w": 200,
+"h": 25
+},
+{
+"file": "ci9350.txp",
+"text": "The Truth of the Case",
+"x": 158,
+"y": 7,
+"w": 236,
+"h": 20
+},
+{
+"file": "ci9360.txp",
+"text": "Omi’s Death",
+"x": 263,
+"y": 7,
+"w": 132,
+"h": 20
+},
+{
+"file": "ci9370.txp",
+"text": "Who Killed Natsume?",
+"x": 158,
+"y": 7,
+"w": 236,
+"h": 20
+},
+{
+"file": "ci9380.txp",
+"text": "The Way Forward",
+"x": 198,
+"y": 7,
+"w": 197,
+"h": 25
+},
+{
+"file": "ci9390.txp",
+"text": "Where Are the Children?",
+"x": 123,
+"y": 7,
+"w": 271,
+"h": 20
+},
+{
+"file": "ci9400.txp",
+"text": "The Necklace",
+"x": 245,
+"y": 6,
+"w": 149,
+"h": 21
+},
+{
+"file": "ci9410.txp",
+"text": "Playing Family",
+"x": 234,
+"y": 7,
+"w": 162,
+"h": 25
+},
+{
+"file": "ci9420.txp",
+"text": "Two Bodies",
+"x": 267,
+"y": 7,
+"w": 127,
+"h": 20
+},
+{
+"file": "ci9430.txp",
+"text": "Haguro Kaoru",
+"x": 237,
+"y": 9,
+"w": 158,
+"h": 23
+},
+{
+"file": "ci9440.txp",
+"text": "Who Is Hanako?",
+"x": 216,
+"y": 6,
+"w": 178,
+"h": 21
+},
+{
+"file": "ci9450.txp",
+"text": "The Culprit’s Profile",
+"x": 173,
+"y": 7,
+"w": 221,
+"h": 25
+},
+{
+"file": "ci9460.txp",
+"text": "The Photo",
+"x": 281,
+"y": 7,
+"w": 113,
+"h": 20
+},
+{
+"file": "ci9470.txp",
+"text": "Kirisaki Emi",
+"x": 260,
+"y": 6,
+"w": 135,
+"h": 21
+},
+{
+"file": "ci9480.txp",
+"text": "The List of Taboo Names",
+"x": 122,
+"y": 7,
+"w": 272,
+"h": 20
+},
+{
+"file": "ci9490.txp",
+"text": "The Truth of the List",
+"x": 169,
+"y": 7,
+"w": 226,
+"h": 20
+},
+{
+"file": "02_Selecter.txp",
+"text": "Case 0",
+"x": 124,
+"y": 15,
+"w": 38,
+"h": 11
+},
+{
+"file": "02_Selecter.txp",
+"text": "The Vanishing Customers",
+"x": 13,
+"y": 40,
+"w": 192,
+"h": 18
+},
+{
+"file": "03_Selecter.txp",
+"text": "Case 1",
+"x": 125,
+"y": 14,
+"w": 38,
+"h": 11
+},
+{
+"file": "03_Selecter.txp",
+"text": "A High-Paying Job",
+"x": 14,
+"y": 38,
+"w": 203,
+"h": 28
+},
+{
+"file": "04_Selecter.txp",
+"text": "Case 2",
+"x": 123,
+"y": 15,
+"w": 39,
+"h": 10
+},
+{
+"file": "04_Selecter.txp",
+"text": "The Red Vest",
+"x": 14,
+"y": 39,
+"w": 149,
+"h": 22
+},
+{
+"file": "05_Selecter.txp",
+"text": "Case 3",
+"x": 124,
+"y": 15,
+"w": 38,
+"h": 10
+},
+{
+"file": "05_Selecter.txp",
+"text": "The Pet in the Sewer",
+"x": 13,
+"y": 40,
+"w": 197,
+"h": 19
+},
+{
+"file": "06_Selecter.txp",
+"text": "Final Case",
+"x": 103,
+"y": 15,
+"w": 59,
+"h": 10
+},
+{
+"file": "06_Selecter.txp",
+"text": "Coin Locker Baby",
+"x": 14,
+"y": 38,
+"w": 196,
+"h": 26
+},
+{
+"file": "08_Selecter.txp",
+"text": "Ranko",
+"x": 122,
+"y": 13,
+"w": 40,
+"h": 12
+},
+{
+"file": "08_Selecter.txp",
+"text": "The Necklace of Death",
+"x": 14,
+"y": 38,
+"w": 209,
+"h": 21
+},
+{
+"file": "09_Selecter.txp",
+"text": "D.K.",
+"x": 136,
+"y": 15,
+"w": 26,
+"h": 10
+},
+{
+"file": "09_Selecter.txp",
+"text": "The Undying Convict",
+"x": 13,
+"y": 39,
+"w": 205,
+"h": 24
+},
+{
+"file": "anm1700.dat",
+"text": "Overall grade:",
+"x": 40,
+"y": 362,
+"w": 100,
+"h": 17
+},
+{
+"file": "anm1700.dat",
+"text": "Case 0",
+"x": 199,
+"y": 364,
+"w": 44,
+"h": 11
+},
+{
+"file": "anm1700.dat",
+"text": "The Vanishing Customers",
+"x": 49,
+"y": 426,
+"w": 269,
+"h": 22
+},
+{
+"file": "anm1700.dat",
+"text": "A High-Paying Job",
+"x": 73,
+"y": 6,
+"w": 241,
+"h": 27
+},
+{
+"file": "anm1700.dat",
+"text": "The Red Vest",
+"x": 73,
+"y": 39,
+"w": 170,
+"h": 21
+},
+{
+"file": "anm1700.dat",
+"text": "The Pet in the Sewer",
+"x": 73,
+"y": 72,
+"w": 267,
+"h": 22
+},
+{
+"file": "anm1700.dat",
+"text": "Coin Locker Baby",
+"x": 73,
+"y": 105,
+"w": 230,
+"h": 27
+},
+{
+"file": "anm1700.dat",
+"text": "The Undying Convict",
+"x": 73,
+"y": 138,
+"w": 278,
+"h": 27
+},
+{
+"file": "anm1700.dat",
+"text": "Hanako in the Toilet",
+"x": 72,
+"y": 171,
+"w": 271,
+"h": 21
+},
+{
+"file": "anm1700.dat",
+"text": "The Necklace of Death",
+"x": 73,
+"y": 204,
+"w": 294,
+"h": 21
+},
+{
+"file": "anm1700.dat",
+"text": "Ranko",
+"x": 6,
+"y": 6,
+"w": 45,
+"h": 12
+},
+{
+"file": "anm1700.dat",
+"text": "Kaoru",
+"x": 8,
+"y": 27,
+"w": 44,
+"h": 11
+},
+{
+"file": "anm1700.dat",
+"text": "D.K.",
+"x": 22,
+"y": 48,
+"w": 29,
+"h": 11
+},
+{
+"file": "anm1700.dat",
+"text": "Final",
+"x": 15,
+"y": 68,
+"w": 37,
+"h": 12
+},
+{
+"file": "anm1700.dat",
+"text": "Case 3",
+"x": 8,
+"y": 90,
+"w": 43,
+"h": 11
+},
+{
+"file": "anm1700.dat",
+"text": "Case 2",
+"x": 7,
+"y": 111,
+"w": 44,
+"h": 11
+},
+{
+"file": "anm1700.dat",
+"text": "Case 1",
+"x": 9,
+"y": 132,
+"w": 43,
+"h": 11
+},
+{
+"file": "anm1005.dat",
+"text": "This story is",
+"x": 81,
+"y": 73,
+"w": 178,
+"h": 35
+},
+{
+"file": "anm1005.dat",
+"text": "a work of fiction.",
+"x": 81,
+"y": 115,
+"w": 248,
+"h": 29
+},
+{
+"file": "anm1005.dat",
+"text": "All the names",
+"x": 81,
+"y": 163,
+"w": 200,
+"h": 28
+},
+{
+"file": "anm1005.dat",
+"text": "of groups, places,",
+"x": 81,
+"y": 209,
+"w": 255,
+"h": 35
+},
+{
+"file": "anm1005.dat",
+"text": "companies, persons",
+"x": 81,
+"y": 250,
+"w": 291,
+"h": 34
+},
+{
+"file": "anm1005.dat",
+"text": "and so on in it",
+"x": 81,
+"y": 291,
+"w": 207,
+"h": 28
+},
+{
+"file": "anm1005.dat",
+"text": "are made up,",
+"x": 81,
+"y": 336,
+"w": 192,
+"h": 35
+},
+{
+"file": "anm1005.dat",
+"text": "and have nothing",
+"x": 81,
+"y": 376,
+"w": 256,
+"h": 35
+},
+{
+"file": "anm1005.dat",
+"text": "whatever to do with",
+"x": 80,
+"y": 418,
+"w": 292,
+"h": 28
+},
+{
+"file": "anm1005.dat",
+"text": "any real names.",
+"x": 81,
+"y": 464,
+"w": 233,
+"h": 35
+},
+{
+"file": "anm9900.dat",
+"text": "0",
+"x": 4,
+"y": 4,
+"w": 15,
+"h": 19
+},
+{
+"file": "anm9900.dat",
+"text": "1",
+"x": 29,
+"y": 4,
+"w": 13,
+"h": 19
+},
+{
+"file": "anm9900.dat",
+"text": "2",
+"x": 53,
+"y": 4,
+"w": 14,
+"h": 19
+},
+{
+"file": "anm9900.dat",
+"text": "3",
+"x": 76,
+"y": 4,
+"w": 15,
+"h": 19
+},
+{
+"file": "anm9900.dat",
+"text": "4",
+"x": 100,
+"y": 4,
+"w": 15,
+"h": 19
+},
+{
+"file": "anm9900.dat",
+"text": "5",
+"x": 124,
+"y": 4,
+"w": 15,
+"h": 19
+},
+{
+"file": "anm9900.dat",
+"text": "6",
+"x": 148,
+"y": 4,
+"w": 15,
+"h": 19
+},
+{
+"file": "anm9900.dat",
+"text": "7",
+"x": 173,
+"y": 4,
+"w": 14,
+"h": 19
+}
+]

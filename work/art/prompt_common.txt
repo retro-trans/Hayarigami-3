@@ -1,0 +1,6 @@
+Edit the attached picture. It is a canvas with two separate still images from a video game, one above the other, on black. Replace the Japanese lettering in them with the English lettering given below.
+Rules:
+- Change only the lettering. Keep the canvas size, the position, tilt and perspective of every paper, table lines, drawings, shadows, paper grain, lighting and colours exactly as they are. Do not crop, zoom, move or restyle anything.
+- Set the English text in the same place, tilt, ink colour and kind of lettering (print stays print, handwriting stays handwriting) as the Japanese text it replaces. Erase all Japanese characters.
+- The pictures are shown very small, so make the letters as large as the place allows, bold enough and clearly legible. Break lines where needed. Keep text inside its paper or table cell.
+- Spell the text exactly as given. Add no other text. Lettering that is blurred in the original stays blurred and unreadable.

@@ -1,0 +1,499 @@
+{
+ "policy": {
+  "name_order": "Japanese order: family name first (Kazami Junya). No macrons (Soichiro, Domyoji).",
+  "honorifics": "-san, -kun, -chan dropped in narration by a narrator who only means \"Kogure\"; kept in dialogue where the choice of address says something. \"Senpai\" stays: it is how Kogure addresses Kazami. 警部補/警部 used as address = \"Inspector\"; ranks in full in introductions.",
+  "narrator": "Kazami narrates in the first person, polite, reflective, dry. Past tense for events; present tense only in the prologue (dying) and for general remarks.",
+  "punctuation": "“...” speech; ‘...’ inside speech; 『』 = titles or quoted notes: “...” ; dash — ; ellipsis ... ; ★ and ♪ dropped or turned into wording",
+  "unknown_gender": "never infer from the name: reword or use they"
+ },
+ "characters": [
+  {
+   "jp": "風海純也",
+   "reading": "かざみ じゅんや",
+   "en": "Kazami Junya",
+   "gender": "male",
+   "position": "25, assistant inspector, Police History Compilation Office; player, name can be changed",
+   "voice": "“boku”, soft-spoken, polite to everyone, thoughtful",
+   "address": "Kogure: Senpai; Kagome: Kazami; Suimei: Junya; Yuka: Kazami-san",
+   "source": [
+    "https://ja.wikipedia.org/wiki/流行り神",
+    "https://game.watch.impress.co.jp/docs/news/168582.html",
+    "script"
+   ]
+  },
+  {
+   "jp": "小暮宗一郎",
+   "reading": "こぐれ そういちろう",
+   "en": "Kogure Soichiro",
+   "gender": "male",
+   "position": "29, sergeant, Compilation Office; judo build; Kazami’s junior in rank, older",
+   "voice": "sports-club officer talk: “Osu!”, ends in “sir!”; booming, earnest, terrified of blood and ghosts; adores idols",
+   "address": "calls Kazami “Senpai”",
+   "source": [
+    "https://ja.wikipedia.org/wiki/流行り神",
+    "https://game.watch.impress.co.jp/docs/news/168582.html",
+    "script"
+   ]
+  },
+  {
+   "jp": "犬童蘭子",
+   "reading": "いんどう らんこ",
+   "en": "Indo Ranko",
+   "gender": "female",
+   "position": "inspector, head of the Compilation Office; gambles and naps",
+   "voice": "fake Osaka dialect: breezy, slangy, teasing (ain’t, ya, hon); sometimes suddenly wise",
+   "address": "Inspector Indo; Kagome too",
+   "source": [
+    "https://ja.wikipedia.org/wiki/流行り神",
+    "https://game.watch.impress.co.jp/docs/news/168582.html",
+    "script"
+   ]
+  },
+  {
+   "jp": "賀茂泉かごめ",
+   "reading": "かもいずみ かごめ",
+   "en": "Kamoizumi Kagome",
+   "gender": "female",
+   "position": "25, assistant inspector, career track; profiler formerly at the forensic research institute; glasses",
+   "voice": "sharp, imperious, sarcastic; science above all; “ice queen”",
+   "address": "Kazami: Inspector Kamoizumi; Haguro: Kagome-senpai",
+   "source": [
+    "https://ja.wikipedia.org/wiki/流行り神",
+    "https://game.watch.impress.co.jp/docs/news/168582.html",
+    "script"
+   ]
+  },
+  {
+   "jp": "羽黒薫",
+   "reading": "はぐろ かおる",
+   "en": "Haguro Kaoru",
+   "gender": "male",
+   "position": "sergeant, Criminal Affairs; glasses, looks like a kid; true age unknown",
+   "voice": "cheerful, childish, glib; occult nerd who drops bombs",
+   "address": "Haguro-san",
+   "source": [
+    "https://ja.wikipedia.org/wiki/流行り神",
+    "https://game.watch.impress.co.jp/docs/news/168582.html",
+    "script"
+   ]
+  },
+  {
+   "jp": "霧崎水明",
+   "reading": "きりさき すいめい",
+   "en": "Kirisaki Suimei",
+   "gender": "male",
+   "position": "folklore lecturer at Sumino University; raised with Kazami like a brother",
+   "voice": "calm, dry, lecturing, laconic",
+   "address": "Kazami calls him 兄さん: “Suimei”",
+   "source": [
+    "https://ja.wikipedia.org/wiki/流行り神",
+    "script"
+   ]
+  },
+  {
+   "jp": "式部人見",
+   "reading": "しきぶ ひとみ",
+   "en": "Shikibu Hitomi",
+   "gender": "female (「美人監察医」)",
+   "position": "medical examiner, Kamone University Hospital; old friend of Suimei",
+   "voice": "cool, rational, teasing; occult sceptic",
+   "address": "Hitomi-san",
+   "source": [
+    "https://ja.wikipedia.org/wiki/流行り神"
+   ]
+  },
+  {
+   "jp": "間宮ゆうか",
+   "reading": "まみや ゆうか",
+   "en": "Mamiya Yuka",
+   "gender": "female (「ゆうかちゃん」)",
+   "position": "student of Suimei, self-styled occult journalist",
+   "voice": "bubbly, fast, nosy",
+   "address": "Yuka",
+   "source": [
+    "https://ja.wikipedia.org/wiki/流行り神"
+   ]
+  },
+  {
+   "jp": "道明寺秋彦",
+   "reading": "どうみょうじ あきひこ",
+   "en": "Domyoji Akihiko",
+   "gender": "unconfirmed on the wiki; script to check",
+   "position": "claims a different post every time; brings secret information",
+   "voice": "flippant, slick",
+   "address": "Domyoji",
+   "source": [
+    "https://ja.wikipedia.org/wiki/流行り神"
+   ]
+  },
+  {
+   "jp": "小暮綾",
+   "reading": "こぐれ あや",
+   "en": "Kogure Aya",
+   "gender": "female (妹)",
+   "position": "Kogure’s younger sister, model school",
+   "voice": "check in case 1",
+   "address": "Aya",
+   "source": [
+    "https://ja.wikipedia.org/wiki/流行り神",
+    "script"
+   ]
+  },
+  {
+   "jp": "霧崎恵美",
+   "reading": "きりさき えみ",
+   "en": "Kirisaki Emi",
+   "gender": "female (wife of D.K.)",
+   "position": "death-row inmate",
+   "voice": "",
+   "address": "",
+   "source": [
+    "https://ja.wikipedia.org/wiki/流行り神"
+   ]
+  }
+ ],
+ "terms": {
+  "警察史編纂室": "Police History Compilation Office (short: Compilation Office)",
+  "警視庁": "Metropolitan Police Department (MPD)",
+  "警視庁怪異事件ファイル": "MPD Paranormal Case Files",
+  "警視庁非公認事件記録": "MPD Unofficial Case File",
+  "巡査部長": "Sergeant",
+  "警部補": "Assistant Inspector (address: Inspector)",
+  "警部": "Inspector",
+  "捜査一課": "First Investigation Division",
+  "都市伝説": "urban legend",
+  "カリッジ・ポイント": "Courage Points",
+  "推理ロジック": "Deduction Logic",
+  "分岐ツリー": "Branch Tree",
+  "科学ルート": "Science Route",
+  "オカルトルート": "Occult Route",
+  "Ｆ．Ｏ．Ａ．Ｆ．": "F.O.A.F. (friend of a friend)",
+  "Ｆ．Ｏ．Ａ．Ｆ．データベース": "F.O.A.F. Database",
+  "キーワード": "keyword",
+  "須未乃大学": "Sumino University",
+  "鴨根大学": "Kamone University",
+  "岳仙大学": "Gakusen University",
+  "ひかりの家": "House of Light",
+  "相羽学園": "Aiba Academy",
+  "オルレアンのうわさ": "Rumor in Orléans",
+  "ブルンバン": "Brunvand",
+  "エドガール・モラン": "Edgar Morin",
+  "メリーさん": "Mary (Mary-san)",
+  "赤いちゃんちゃんこ": "the Red Vest",
+  "コインロッカーベイビー": "Coin Locker Baby",
+  "人魚の肉": "Flesh of the Mermaid",
+  "か－６": "File Ka-6 (kana letter of the file is kept: Ka-78, A-46, Ta-56, Ka-99)",
+  "セルフ・クエスチョン": "Self-Question"
+ },
+ "titles": {
+  "第零話": "Case 0: The Vanishing Customers",
+  "第一話": "Case 1: A High-Paying Job",
+  "第二話": "Case 2: The Red Vest",
+  "第三話": "Case 3: The Pet in the Sewer",
+  "最終話": "Final Case: Coin Locker Baby",
+  "蘭子編": "Ranko: The Necklace of Death",
+  "Ｄ．Ｋ．編": "D.K.: The Undying Convict"
+ },
+ "readings": {
+  "小暮宗一郎": {
+   "kana": "こぐれ そういちろう",
+   "en": "Kogure Soichiro",
+   "source": "deduction notes"
+  },
+  "羽黒薫": {
+   "kana": "はぐろ かおる",
+   "en": "Haguro Kaoru",
+   "source": "deduction notes"
+  },
+  "犬童蘭子": {
+   "kana": "いんどう らんこ",
+   "en": "Indo Ranko",
+   "source": "deduction notes"
+  },
+  "賀茂泉かごめ": {
+   "kana": "かもいずみ かごめ",
+   "en": "Kamoizumi Kagome",
+   "source": "deduction notes"
+  },
+  "小暮綾": {
+   "kana": "こぐれ あや",
+   "en": "Kogure Aya",
+   "source": "deduction notes"
+  },
+  "呂津修治": {
+   "kana": "ろず しゅうじ",
+   "en": "Rozu Shuji",
+   "source": "deduction notes"
+  },
+  "荒川えみり": {
+   "kana": "あらかわ えみり",
+   "en": "Arakawa Emiri",
+   "source": "deduction notes"
+  },
+  "赤坂英二": {
+   "kana": "あかさか えいじ",
+   "en": "Akasaka Eiji",
+   "source": "deduction notes"
+  },
+  "伊従春菜": {
+   "kana": "いより はるな",
+   "en": "Iyori Haruna",
+   "source": "deduction notes"
+  },
+  "黒崎詩織": {
+   "kana": "くろさき しおり",
+   "en": "Kurosaki Shiori",
+   "source": "deduction notes"
+  },
+  "木村昭義": {
+   "kana": "きむら あきよし",
+   "en": "Kimura Akiyoshi",
+   "source": "deduction notes"
+  },
+  "五十嵐沙耶": {
+   "kana": "いがらし さや",
+   "en": "Igarashi Saya",
+   "source": "deduction notes"
+  },
+  "井出純子": {
+   "kana": "いで じゅんこ",
+   "en": "Ide Junko",
+   "source": "deduction notes"
+  },
+  "柴田かなえ": {
+   "kana": "しばた かなえ",
+   "en": "Shibata Kanae",
+   "source": "deduction notes"
+  },
+  "五十嵐瑠美": {
+   "kana": "いがらし るみ",
+   "en": "Igarashi Rumi",
+   "source": "deduction notes"
+  },
+  "五十嵐留美": {
+   "kana": "いがらし るみ",
+   "en": "Igarashi Rumi",
+   "source": "deduction notes"
+  },
+  "藤波加奈": {
+   "kana": "ふじなみ かな",
+   "en": "Fujinami Kana",
+   "source": "deduction notes"
+  },
+  "間宮ゆうか": {
+   "kana": "まみや ゆうか",
+   "en": "Mamiya Yuka",
+   "source": "deduction notes"
+  },
+  "霧崎水明": {
+   "kana": "きりさき すいめい",
+   "en": "Kirisaki Suimei",
+   "source": "deduction notes"
+  },
+  "道明寺秋彦": {
+   "kana": "どうみょうじ あきひこ",
+   "en": "Domyoji Akihiko",
+   "source": "deduction notes"
+  },
+  "瀬尾靖": {
+   "kana": "せお やすし",
+   "en": "Seo Yasushi",
+   "source": "deduction notes"
+  },
+  "柴田愛": {
+   "kana": "しばた あい",
+   "en": "Shibata Ai",
+   "source": "deduction notes"
+  },
+  "中嶋亜矢子": {
+   "kana": "なかしま あやこ",
+   "en": "Nakashima Ayako",
+   "source": "deduction notes"
+  },
+  "柳井美也子": {
+   "kana": "やない みやこ",
+   "en": "Yanai Miyako",
+   "source": "deduction notes"
+  },
+  "井出清美": {
+   "kana": "いで きよみ",
+   "en": "Ide Kiyomi",
+   "source": "deduction notes"
+  },
+  "等々力定弘": {
+   "kana": "とどろき さだひろ",
+   "en": "Todoroki Sadahiro",
+   "source": "deduction notes"
+  },
+  "大藪宣子": {
+   "kana": "おおやぶ のぶこ",
+   "en": "Oyabu Nobuko",
+   "source": "deduction notes"
+  },
+  "近藤嶺二": {
+   "kana": "こんどう れいじ",
+   "en": "Kondo Reiji",
+   "source": "deduction notes"
+  },
+  "新納留吉": {
+   "kana": "にいの とめきち",
+   "en": "Niino Tomekichi",
+   "source": "deduction notes"
+  },
+  "須藤公夫": {
+   "kana": "すどう きみお",
+   "en": "Sudo Kimio",
+   "source": "deduction notes"
+  },
+  "堂本咲江": {
+   "kana": "どうもと さきえ",
+   "en": "Domoto Sakie",
+   "source": "deduction notes"
+  },
+  "古内まみ子": {
+   "kana": "ふるうち まみこ",
+   "en": "Furuuchi Mamiko",
+   "source": "deduction notes"
+  },
+  "式部人見": {
+   "kana": "しきぶ ひとみ",
+   "en": "Shikibu Hitomi",
+   "source": "deduction notes"
+  },
+  "佐々木規行": {
+   "kana": "ささき のりゆき",
+   "en": "Sasaki Noriyuki",
+   "source": "deduction notes"
+  },
+  "鴻上黙太郎": {
+   "kana": "こうがみ もくたろう",
+   "en": "Kogami Mokutaro",
+   "source": "deduction notes"
+  },
+  "我妻修一": {
+   "kana": "あがつま しゅういち",
+   "en": "Agatsuma Shuichi",
+   "source": "deduction notes"
+  },
+  "筧麟太郎": {
+   "kana": "かけい りんたろう",
+   "en": "Kakei Rintaro",
+   "source": "deduction notes"
+  },
+  "鏑木光恵": {
+   "kana": "かぶらぎ みつえ",
+   "en": "Kaburagi Mitsue",
+   "source": "deduction notes"
+  },
+  "高山光司": {
+   "kana": "たかやま こうじ",
+   "en": "Takayama Koji",
+   "source": "deduction notes"
+  },
+  "丸穂銀子": {
+   "kana": "まるほ ぎんこ",
+   "en": "Maruho Ginko",
+   "source": "deduction notes"
+  },
+  "夏目京平": {
+   "kana": "なつめ きょうへい",
+   "en": "Natsume Kyohei",
+   "source": "deduction notes"
+  },
+  "加山ともえ": {
+   "kana": "かやま ともえ",
+   "en": "Kayama Tomoe",
+   "source": "deduction notes"
+  },
+  "森作奏子": {
+   "kana": "もりさく かなこ",
+   "en": "Morisaku Kanako",
+   "source": "deduction notes"
+  },
+  "光石明日美": {
+   "kana": "みついし あすみ",
+   "en": "Mitsuishi Asumi",
+   "source": "deduction notes"
+  },
+  "近江久": {
+   "kana": "おうみ ひさし",
+   "en": "Omi Hisashi",
+   "source": "deduction notes"
+  },
+  "檻塚妙子": {
+   "kana": "おりづか たえこ",
+   "en": "Orizuka Taeko",
+   "source": "deduction notes"
+  },
+  "戸越さつき": {
+   "kana": "とごし さつき",
+   "en": "Togoshi Satsuki",
+   "source": "deduction notes"
+  },
+  "冬城八重子": {
+   "kana": "とうじょう やえこ",
+   "en": "Tojo Yaeko",
+   "source": "deduction notes"
+  },
+  "光石拓馬": {
+   "kana": "みついし たくま",
+   "en": "Mitsuishi Takuma",
+   "source": "deduction notes"
+  },
+  "鳴海理乃": {
+   "kana": "なるみ りの",
+   "en": "Narumi Rino",
+   "source": "deduction notes"
+  },
+  "守矢六郎": {
+   "kana": "もりや ろくろう",
+   "en": "Moriya Rokuro",
+   "source": "deduction notes"
+  },
+  "西向亮平": {
+   "kana": "にしむこ りょうへい",
+   "en": "Nishimuko Ryohei",
+   "source": "deduction notes"
+  },
+  "芹沢樹": {
+   "kana": "せりざわ いつき",
+   "en": "Serizawa Itsuki",
+   "source": "deduction notes"
+  },
+  "芹沢健太": {
+   "kana": "せりざわ けんた",
+   "en": "Serizawa Kenta",
+   "source": "deduction notes"
+  },
+  "芹沢智恵子": {
+   "kana": "せりざわ ちえこ",
+   "en": "Serizawa Chieko",
+   "source": "deduction notes"
+  },
+  "芹沢照男": {
+   "kana": "せりざわ てるお",
+   "en": "Serizawa Teruo",
+   "source": "deduction notes"
+  },
+  "犬童誠": {
+   "kana": "いんどう まこと",
+   "en": "Indo Makoto",
+   "source": "deduction notes"
+  },
+  "犬童勇": {
+   "kana": "いんどう ゆう",
+   "en": "Indo Yu",
+   "source": "deduction notes"
+  },
+  "霧崎恵美": {
+   "kana": "きりさき えみ",
+   "en": "Kirisaki Emi",
+   "source": "deduction notes"
+  },
+  "多田典明": {
+   "kana": "ただ のりあき",
+   "en": "Tada Noriaki",
+   "source": "deduction notes"
+  }
+ }
+}

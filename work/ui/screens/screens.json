@@ -1,0 +1,372 @@
+[
+ {
+  "screen": "title",
+  "elements": [
+   {
+    "id": "new_game",
+    "x": 14,
+    "y": 176,
+    "w": 64,
+    "h": 54,
+    "source": "bg5569a.txp (picture)",
+    "limit": ""
+   },
+   {
+    "id": "continue",
+    "x": 96,
+    "y": 196,
+    "w": 92,
+    "h": 20,
+    "source": "bg5569a.txp (picture)",
+    "limit": ""
+   },
+   {
+    "id": "mini_game",
+    "x": 206,
+    "y": 188,
+    "w": 64,
+    "h": 54,
+    "source": "bg5569b.txp (picture)",
+    "limit": ""
+   },
+   {
+    "id": "extras",
+    "x": 298,
+    "y": 202,
+    "w": 72,
+    "h": 22,
+    "source": "bg5569a.txp (picture)",
+    "limit": ""
+   },
+   {
+    "id": "options",
+    "x": 386,
+    "y": 204,
+    "w": 88,
+    "h": 24,
+    "source": "bg5569a.txp (picture)",
+    "limit": ""
+   },
+   {
+    "id": "logo",
+    "x": 62,
+    "y": 12,
+    "w": 364,
+    "h": 138,
+    "source": "kept in Japanese",
+    "limit": ""
+   }
+  ]
+ },
+ {
+  "screen": "select",
+  "elements": [
+   {
+    "id": "heading",
+    "x": 112,
+    "y": 64,
+    "w": 256,
+    "h": 24,
+    "source": "SelectBG.txp (picture)",
+    "limit": ""
+   },
+   {
+    "id": "case_plate",
+    "x": 114,
+    "y": 92,
+    "w": 252,
+    "h": 72,
+    "source": "TITLE archives (picture)",
+    "limit": ""
+   },
+   {
+    "id": "rank",
+    "x": 150,
+    "y": 174,
+    "w": 92,
+    "h": 24,
+    "source": "SelecterC.txp (picture)",
+    "limit": ""
+   },
+   {
+    "id": "read",
+    "x": 308,
+    "y": 176,
+    "w": 136,
+    "h": 20,
+    "source": "SelectBG.txp (picture)",
+    "limit": ""
+   },
+   {
+    "id": "keys",
+    "x": 18,
+    "y": 222,
+    "w": 424,
+    "h": 42,
+    "source": "SelectBG.txp (picture)",
+    "limit": ""
+   }
+  ]
+ },
+ {
+  "screen": "menu",
+  "elements": [
+   {
+    "id": "list",
+    "x": 131,
+    "y": 18,
+    "w": 228,
+    "h": 168,
+    "source": "EBOOT strings, font B",
+    "limit": "room of each string"
+   },
+   {
+    "id": "entry",
+    "x": 164,
+    "y": 34,
+    "w": 130,
+    "h": 18,
+    "source": "EBOOT string",
+    "limit": ""
+   }
+  ]
+ },
+ {
+  "screen": "details",
+  "elements": [
+   {
+    "id": "popup",
+    "x": 97,
+    "y": 209,
+    "w": 197,
+    "h": 56,
+    "source": "EBOOT strings, font B",
+    "limit": ""
+   }
+  ]
+ },
+ {
+  "screen": "sound",
+  "elements": [
+   {
+    "id": "name",
+    "x": 54,
+    "y": 62,
+    "w": 77,
+    "h": 20,
+    "source": "EBOOT 0x8905570.., font B, centred",
+    "limit": "77 px"
+   },
+   {
+    "id": "unlock",
+    "x": 135,
+    "y": 86,
+    "w": 170,
+    "h": 18,
+    "source": "EBOOT strings, font B",
+    "limit": "170 px"
+   },
+   {
+    "id": "player_name",
+    "x": 322,
+    "y": 92,
+    "w": 124,
+    "h": 24,
+    "source": "EBOOT string, font B",
+    "limit": ""
+   }
+  ]
+ },
+ {
+  "screen": "database",
+  "elements": [
+   {
+    "id": "number",
+    "x": 130,
+    "y": 210,
+    "w": 90,
+    "h": 16,
+    "source": "picture and digits",
+    "limit": ""
+   },
+   {
+    "id": "case",
+    "x": 264,
+    "y": 210,
+    "w": 60,
+    "h": 16,
+    "source": "EBOOT string",
+    "limit": ""
+   },
+   {
+    "id": "title",
+    "x": 130,
+    "y": 228,
+    "w": 200,
+    "h": 18,
+    "source": "popup.json / OccultFile.dat",
+    "limit": "200 px"
+   },
+   {
+    "id": "keys",
+    "x": 206,
+    "y": 246,
+    "w": 142,
+    "h": 22,
+    "source": "picture",
+    "limit": ""
+   },
+   {
+    "id": "found",
+    "x": 362,
+    "y": 248,
+    "w": 100,
+    "h": 18,
+    "source": "picture and digits",
+    "limit": ""
+   }
+  ]
+ },
+ {
+  "screen": "entry",
+  "elements": [
+   {
+    "id": "title",
+    "x": 180,
+    "y": 30,
+    "w": 122,
+    "h": 36,
+    "source": "picture made by gfx.py from the title",
+    "limit": ""
+   },
+   {
+    "id": "body",
+    "x": 30,
+    "y": 88,
+    "w": 415,
+    "h": 144,
+    "source": "OccultFile.dat, font B at 84 %",
+    "limit": "415 px a line; code patch at 0x886f5bc"
+   }
+  ]
+ },
+ {
+  "screen": "board",
+  "elements": [
+   {
+    "id": "mode",
+    "x": 10,
+    "y": 2,
+    "w": 130,
+    "h": 18,
+    "source": "EBOOT string, font A",
+    "limit": ""
+   },
+   {
+    "id": "history",
+    "x": 340,
+    "y": 2,
+    "w": 100,
+    "h": 18,
+    "source": "picture",
+    "limit": ""
+   },
+   {
+    "id": "keys",
+    "x": 14,
+    "y": 250,
+    "w": 444,
+    "h": 20,
+    "source": "picture",
+    "limit": ""
+   },
+   {
+    "id": "slot",
+    "x": 268,
+    "y": 110,
+    "w": 86,
+    "h": 30,
+    "source": "keyword goes here",
+    "limit": ""
+   }
+  ]
+ },
+ {
+  "screen": "keyword_picker",
+  "elements": [
+   {
+    "id": "mode",
+    "x": 10,
+    "y": 2,
+    "w": 110,
+    "h": 18,
+    "source": "EBOOT string, font A",
+    "limit": ""
+   },
+   {
+    "id": "keywords",
+    "x": 320,
+    "y": 28,
+    "w": 144,
+    "h": 102,
+    "source": "NN_Keyword.dat, font A",
+    "limit": "120 px"
+   },
+   {
+    "id": "sentence",
+    "x": 28,
+    "y": 204,
+    "w": 424,
+    "h": 38,
+    "source": "NN_Logic options, font A",
+    "limit": "45 bytes; the notes of a portrait use a box at (7,140) 466 x 102 with 4 lines"
+   }
+  ]
+ },
+ {
+  "screen": "minigame",
+  "elements": [
+   {
+    "id": "logo",
+    "x": 84,
+    "y": 38,
+    "w": 312,
+    "h": 102,
+    "source": "picture",
+    "limit": ""
+   },
+   {
+    "id": "list",
+    "x": 146,
+    "y": 167,
+    "w": 188,
+    "h": 96,
+    "source": "EBOOT strings, font A",
+    "limit": ""
+   }
+  ]
+ },
+ {
+  "screen": "rules",
+  "elements": [
+   {
+    "id": "text",
+    "x": 58,
+    "y": 70,
+    "w": 356,
+    "h": 120,
+    "source": "EBOOT 0x890c9ec.., font A",
+    "limit": "355 px, 5 lines; pictures cover the lower right corner"
+   },
+   {
+    "id": "back",
+    "x": 370,
+    "y": 230,
+    "w": 64,
+    "h": 28,
+    "source": "EBOOT string",
+    "limit": ""
+   }
+  ]
+ }
+]

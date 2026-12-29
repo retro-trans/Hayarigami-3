@@ -1,0 +1,21 @@
+*.iso
+__pycache__/
+work/source/
+work/output/
+work/emulator/
+work/ui/shots/
+work/build_src.txt
+# translation working files: commit only the *.en.json copies written by tools/strip_jp.py
+work/translation/en/*.json
+!work/translation/en/*.en.json
+# lettering in illustrations: game pictures and Codex canvases stay local; texts.json and the prompt are kept
+work/art/*
+!work/art/texts.json
+!work/art/prompt_common.txt
+# playtest captures
+work/playtests/
+# local extras
+incoming/
+*.log
+work/ui/*_preview.png
+work/ui/screens/raw/
